@@ -28,7 +28,7 @@ See [docs/PUBLISHING.md](docs/PUBLISHING.md). For firms, a Microsoft 365 admin c
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+AGPL-3.0-only (GNU Affero General Public License v3.0 only), see [LICENSE](LICENSE).
 
 ## Yoraito Core
 
